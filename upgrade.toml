@@ -1,0 +1,9 @@
+# Sui Move Package Upgrade Capabilities
+# This file tracks upgrade capabilities across different networks
+
+[environments.mainnet]
+upgrade_cap = "0xd96f92c3360fe7d653e90fe512a4c5bab0c7bdc314e46f1bb69aae741ced41ae"
+package_id = "0x767aed3a872cd19a19a4e48f270ed068f9e44e2890feec84b9c43a262b7f0dd7"
+network_rpc = "https://fullnode.mainnet.sui.io:443"
+created_at = "2025-08-16T11:53:21.623Z"
+
